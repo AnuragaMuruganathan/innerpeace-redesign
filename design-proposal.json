@@ -1,0 +1,13 @@
+{
+  "site": "innerpeace",
+  "industry": "healer",
+  "style": { "primary": "#103 Monastic Minimalism", "supporting": ["#46 Tactile / Textural"], "layout": ["#65 Immersive Full-Screen", "#61 Magazine Grid"], "interaction": ["#73 Morphing UI", "#59 Kinetic Typography"] },
+  "fonts": ["Jost"],
+  "palette": ["#183d34", "#947448", "#fbfaf7"],
+  "hero": "full-bleed gold-embossed mandala photo, heading bottom-left, scroll-scrubbed circular aperture that narrows the image into a rounded frame as you leave",
+  "sections": ["mandala aperture hero", "wayang shadow-puppet triptych with values", "direct path on teal mandala texture with circle-to-arch morphing swirl painting", "explorative path expanding banner panels", "training bento", "sessions split with tall gold lace photo and bali/online choice", "andreas portrait arch with youtube strip", "reviews magazine grid on forest green", "contact with crossfading quotes over embossed band", "compact footer"],
+  "motifs": ["circular aperture from the mandala centre", "wayang shadow puppets", "gold embossed batik textures"],
+  "components": ["ApertureHero", "WayangTriptych", "MorphFrame", "ExpandPanels", "TrainingBento", "QuoteFade", "ReviewGrid"],
+  "header": "non-sticky, logo left, menu right, whatsapp pill",
+  "footer": "compact forest green, logo + two link rows + contact"
+}

@@ -1,0 +1,73 @@
+{
+  "site": "innerpeace",
+  "originalUrl": "https://innerpeace.id/",
+  "originalDomain": "innerpeace.id",
+  "siteType": "single-page",
+  "industry": "healer",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Jost (closest match to the logo's 'Indonesia' Futura-style sans; 'Inner Peace' is a brush script kept in the logo image)",
+    "allowed": [
+      "Jost"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#183d34",
+      "#947448"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "non-sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": [
+      ".hero",
+      ".paths"
+    ]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": true,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#103 Monastic Minimalism",
+    "supporting": [
+      "#46 Tactile / Textural"
+    ],
+    "layout": [
+      "#65 Immersive Full-Screen",
+      "#61 Magazine Grid"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#59 Kinetic Typography",
+      "3D scroll deck (ojastheeram.com reference)",
+      "WebGL water ripple"
+    ]
+  },
+  "notes": [
+    "User: no play/pause buttons, no slide numbers, spacing tight (<=5px between blocks requested), no eyebrows, short copy.",
+    "User asked for GSAP/Framer scroll motion explicitly -> scrollAnimations rich, still no pins.",
+    "2026-12-11 user: use ojastheeram.com as inspiration for its 3D animation and make the site more interactive -> two sticky scenes allowed (.hero dive, .paths 3D deck, desktop only, off under reduced motion); ripple + 3D tilt cursor effects allowed. Fonts/colours stay the site's own."
+  ]
+}
