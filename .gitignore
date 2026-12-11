@@ -44,3 +44,6 @@ audit/shots/
 backup/
 audit/
 *.log
+
+.vercel
+.env*
